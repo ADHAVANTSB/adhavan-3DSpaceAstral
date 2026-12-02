@@ -66,12 +66,7 @@ const personJsonLd = {
   name: config.author,
   url: config.site,
   description: config.tagline,
-  sameAs: [
-    config.social.github,
-    config.social.linkedin,
-    config.social.twitter,
-    config.social.instagram,
-  ],
+  sameAs: [config.social.github, config.social.linkedin],
 };
 
 export default function RootLayout({
@@ -95,7 +90,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
         />
-        {process.env.UMAMI_SITE_ID && (
+        {process.env.UMAMI_SITE_ID && UMAMI_SRC && (
           <Script
             defer
             src={UMAMI_SRC}

@@ -11,7 +11,7 @@ import {
 import { usePreloader } from "../preloader";
 import { BlurIn, BoxReveal } from "../reveal-animations";
 import ScrollDownIcon from "../scroll-down-icon";
-import { SiGithub, SiLinkedin, SiX } from "react-icons/si";
+import { SiGithub, SiLinkedin } from "react-icons/si";
 import { config } from "@/data/config";
 
 import SectionWrapper from "../ui/section-wrapper";
@@ -67,7 +67,7 @@ const HeroSection = () => {
                     >
                       {config.author.split(" ")[0]}
                       <br className="md:block hiidden" />
-                      {config.author.split(" ")[1]}
+                      {config.author.split(" ").slice(1).join(" ")}
                     </h1>
                   </TooltipTrigger>
                   <TooltipContent
@@ -91,13 +91,7 @@ const HeroSection = () => {
               </Blur>
             </div>
             <div className="mt-8 flex flex-col gap-3 w-fit">
-              <Link
-                href={
-                  "https://drive.google.com/file/d/1MTSsUA8V7Po2AsNXT8kZ5sLOpzC8l7qm/view?usp=sharing"
-                }
-                target="_blank"
-                className="flex-1"
-              >
+              <Link href="/resume" className="flex-1">
                 <Box animate={!isLoading} delay={2}>
                   <Button className="flex items-center gap-2 w-full">
                     <File size={24} />
@@ -122,14 +116,6 @@ const HeroSection = () => {
                   </TooltipContent>
                 </Tooltip>
                 <div className="flex items-center h-full gap-2">
-                  <Link
-                    href={config.social.twitter}
-                    target="_blank"
-                  >
-                    <Button variant={"outline"}>
-                      <SiX size={24} />
-                    </Button>
-                  </Link>
                   <Link
                     href={config.social.github}
                     target="_blank"

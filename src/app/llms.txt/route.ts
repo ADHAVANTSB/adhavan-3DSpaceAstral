@@ -3,6 +3,8 @@ import { EXPERIENCE } from "@/data/constants";
 import projects from "@/data/projects";
 import { getBlogPosts } from "@/lib/mdx";
 
+export const dynamic = "force-static";
+
 export function GET() {
   const projectLines = projects.map((p) => {
     const source = p.github ? ` (source: ${p.github})` : "";
@@ -47,8 +49,8 @@ export function GET() {
     `- Contact form: ${config.site}/#contact`,
     `- GitHub: ${config.social.github}`,
     `- LinkedIn: ${config.social.linkedin}`,
-    `- X: ${config.social.twitter}`,
-    `- Instagram: ${config.social.instagram}`,
+    `- Phone: +91 7358417698`,
+    `- Location: Chennai, India`,
     "",
   ].join("\n");
 

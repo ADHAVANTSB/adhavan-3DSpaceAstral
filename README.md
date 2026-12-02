@@ -1,35 +1,37 @@
 <div align="center">
 
-# 🚀 3D Portfolio
+# 🚀 Adhavan T S B — 3D Portfolio
 
-**A developer portfolio you can actually play with.** Press keys on a 3D keyboard, watch other visitors' cursors fly by, and chat with whoever's online.
+**A developer portfolio you can actually play with.** Press keys on a 3D keyboard, explore the space theme, and browse projects and experience.
 
-### [✨ Live Demo → nareshkhatri.dev](https://nareshkhatri.dev)
+### [✨ Live Demo → adhavantsb.github.io](https://adhavantsb.github.io)
 
-[![GitHub stars](https://img.shields.io/github/stars/Naresh-Khatri/3d-portfolio?style=flat&logo=github)](https://github.com/Naresh-Khatri/3d-portfolio/stargazers)
-[![Forks](https://img.shields.io/github/forks/Naresh-Khatri/3d-portfolio?style=flat&logo=github)](https://github.com/Naresh-Khatri/3d-portfolio/network/members)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Next.js 16](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Naresh-Khatri/3d-portfolio)
-
-<!-- swap for demo video: drag an .mp4 into the GitHub web editor, paste the user-attachments URL on its own line here -->
-![Portfolio Preview](https://github.com/Naresh-Khatri/3d-portfolio/blob/main/public/assets/projects-screenshots/portfolio/landing.png?raw=true)
+![Portfolio Preview](public/assets/projects-screenshots/portfolio/landing.png)
 
 </div>
 
-> **Free to use!** This portfolio is open source. If you use it, a credit/link back would be really appreciated 🙏
+## 👋 About
+
+I'm **Adhavan T S B**, a Software Engineer and .NET Full Stack Developer based in Chennai, India, with 2+ years of experience building enterprise-grade applications using Angular, TypeScript, C#, ASP.NET Core, .NET 8, Microservices, SQL Server and Microsoft Azure.
+
+- 📧 [adhavan955@gmail.com](mailto:adhavan955@gmail.com)
+- 📞 +91 7358417698
+- 💼 [LinkedIn](https://www.linkedin.com/in/adhavan-tsb)
+- 💻 [GitHub](https://github.com/ADHAVANTSB)
 
 ## ✨ Features
 
-- **Interactive 3D Keyboard** — Programmatically generated Chibi keyboard where each keycap represents a skill, revealing titles and descriptions on hover/press. Try colors, logos, and layouts in the [Chibi keycap customizer](https://chibi.nareshkhatri.dev/demo/keycaps).
+- **Interactive 3D Keyboard** — Programmatically generated Chibi keyboard where each keycap represents a skill, revealing titles and descriptions on hover/press.
 - **Live Multiplayer** — See other visitors' cursors in realtime, who's online, and chat with them ([details](#-realtime-features-optional))
 - **Buttery Animations** — GSAP + Framer Motion powered scroll, hover, and reveal animations
 - **Space Theme** — Floating particles on a dark canvas for a cosmic vibe
 - **Easter Eggs** — Open DevTools and follow the clues 🐱
 - **Light & Dark Mode** — Full theme support with cheeky disclaimer toasts
 - **Responsive** — Works across all screen sizes
-- **Contact Form** — Email delivery via Resend
+- **Contact Form** — Opens your email app with the message ready to send
 - **Analytics** _(optional)_ — Umami analytics integration
 
 ## 🛠️ Tech Stack
@@ -40,7 +42,7 @@
 | **Styling** | Tailwind CSS, Shadcn UI, Aceternity UI |
 | **Animation** | GSAP, Framer Motion |
 | **3D** | @chibi3d/runtime, Three.js, React Three Fiber |
-| **Email** | Resend |
+| **Contact** | mailto link |
 | **Misc** | Lenis (smooth scroll), Zod, next-themes |
 
 ---
@@ -57,8 +59,8 @@
 1. **Clone the repository:**
 
     ```bash
-    git clone https://github.com/Naresh-Khatri/3d-portfolio.git
-    cd 3d-portfolio
+    git clone https://github.com/ADHAVANTSB/adhavan-3DSpaceAstral.git
+    cd adhavan-3DSpaceAstral
     ```
 
 2. **Install dependencies:**
@@ -69,7 +71,7 @@
 
 3. **Set up environment variables:**
 
-    Copy `.env.example` to `.env.local` and fill in the values:
+    Copy `.env.example` to `.env.local` and fill in the optional values:
 
     ```bash
     cp .env.example .env.local
@@ -77,7 +79,6 @@
 
     | Variable | Required | Description |
     |---|---|---|
-    | `RESEND_API_KEY` | Yes | API key from [Resend](https://resend.com) for the contact form |
     | `NEXT_PUBLIC_WS_URL` | No | WebSocket server URL for realtime features (cursors, chat, presence) |
     | `UMAMI_DOMAIN` | No | Umami analytics script URL |
     | `UMAMI_SITE_ID` | No | Umami website ID |
@@ -115,26 +116,23 @@ All personal info is centralized in [`src/data/config.ts`](src/data/config.ts). 
 
 ```ts
 const config = {
-  title: "Your Name | Your Title",
+  title: "Adhavan T S B | Software Engineer",
   description: {
     long: "Your long description for SEO...",
     short: "Your short description...",
   },
   keywords: ["your", "keywords"],
-  author: "Your Name",
-  email: "you@example.com",
-  site: "https://yoursite.com",
+  author: "Adhavan T S B",
+  email: "adhavan955@gmail.com",
+  site: "https://adhavantsb.github.io",
 
   // GitHub stars button in the header
-  githubUsername: "your-github-username",
-  githubRepo: "your-repo-name",
+  githubUsername: "ADHAVANTSB",
+  githubRepo: "adhavan-3DSpaceAstral",
 
   social: {
-    twitter: "https://x.com/you",
-    linkedin: "https://linkedin.com/in/you",
-    instagram: "https://instagram.com/you",
-    facebook: "https://facebook.com/you",
-    github: "https://github.com/you",
+    linkedin: "https://www.linkedin.com/in/adhavan-tsb",
+    github: "https://github.com/ADHAVANTSB",
   },
 };
 ```
@@ -176,16 +174,13 @@ The portfolio supports optional realtime features powered by a **separate backen
 These features activate automatically when the `NEXT_PUBLIC_WS_URL` environment variable is set. Without it, the portfolio works perfectly fine as a static site — no realtime features, no backend dependency.
 
 > [!NOTE]
-> The backend API is **not open source**. This is intentional! Too many people have cloned the portfolio and claimed they built it from scratch. The realtime server stays private to keep the live experience unique and make it stand out.
-
+> The original backend API is **not open source**. The realtime server stays private. See the [original project](https://github.com/Naresh-Khatri/3d-portfolio) for upstream details.
 
 ---
 
 ## 🚀 Deployment
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Naresh-Khatri/3d-portfolio)
-
-This site is deployed on **Vercel**. To deploy your own:
+This portfolio can be deployed to **Vercel** or any platform that supports Next.js:
 
 1. Push your code to a GitHub repository
 2. Connect the repository to [Vercel](https://vercel.com)
@@ -194,16 +189,8 @@ This site is deployed on **Vercel**. To deploy your own:
 
 ---
 
-## 🤝 Contributing
-
-If you'd like to contribute or suggest improvements, feel free to open an issue or submit a pull request. All contributions are welcome!
-
----
-
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
 
-If you use this portfolio, a credit or link back to the [original repo](https://github.com/Naresh-Khatri/3d-portfolio) would be much appreciated ❤️
-
-Note on analytics: a deployed copy reports its own hostname once per browser (nothing else — no visitor, page, or referrer data) so I can see where the template gets used.
+Based on the open-source [3D portfolio by Naresh Khatri](https://github.com/Naresh-Khatri/3d-portfolio), used under the MIT License. Credit and thanks to the original author.
