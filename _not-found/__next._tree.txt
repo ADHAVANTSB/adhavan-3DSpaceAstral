@@ -1,0 +1,3 @@
+:HL["/adhavan-3DSpaceAstral/_next/static/chunks/00~7-5rs6by4p.css","style"]
+:HL["/adhavan-3DSpaceAstral/_next/static/chunks/0tekzvmm~3870.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"j7jCxvOODsWs8uTrAGiz5"}

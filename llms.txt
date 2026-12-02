@@ -1,0 +1,48 @@
+# Adhavan T S B
+
+> Software Engineer | .NET Full Stack Developer
+
+Site: https://adhavantsb.github.io/adhavan-3DSpaceAstral
+
+## Projects
+
+- [Dial Care](#): Healthcare appointment booking
+- [Aval AI Assistant](#): Tamil & English voice assistant (source: https://github.com/ADHAVANTSB/aval-speak-listen-do)
+- [Document Extraction API](#): Document automation API
+- [Nakshatra](#): Interactive digital platform (source: https://github.com/ADHAVANTSB/nakshatra-app)
+- [AI Chocolate Shop](#): E-commerce & AI chatbot (source: https://github.com/ADHAVANTSB/AI_chocolate_shop_chat_bot)
+- [ADF to Fabric Migration](#): Data engineering
+- [Power BI Dashboard](#): Business intelligence
+
+## Experience
+
+### Software Engineer (.NET Full Stack Developer), TechStar Group · Chennai, India
+Dec 2024 - Present
+
+- Building Carrington, a patient appointment booking system for a US healthcare provider.
+- Developing Angular components and .NET 8 APIs for appointment scheduling workflows.
+- Implementing authentication, Entity Framework Core data access and Azure integrations.
+- Designing REST APIs and microservices backed by SQL Server for enterprise applications.
+- Supporting internal enterprise apps plus Business Intelligence and Power Platform solutions.
+
+### GenAI Trainee, PALGenie Technologies · Chennai, India
+May 2024 - Nov 2024
+
+- Built a dashboard authentication API using Python and FastAPI.
+- Developed a document extraction API with Azure Form Recognizer.
+- Integrated REST endpoints and validated extracted document data.
+
+## Writing
+
+- [Blog](https://adhavantsb.github.io/adhavan-3DSpaceAstral/blogs)
+- [Achieving Milestone: Adding Blogs Section](https://adhavantsb.github.io/adhavan-3DSpaceAstral/blogs/achieving-milestone)
+- [Resume](https://adhavantsb.github.io/adhavan-3DSpaceAstral/resume)
+
+## Contact
+
+- Email: adhavan955(at)gmail.com
+- Contact form: https://adhavantsb.github.io/adhavan-3DSpaceAstral/#contact
+- GitHub: https://github.com/ADHAVANTSB
+- LinkedIn: https://www.linkedin.com/in/adhavan-tsb
+- Phone: +91 7358417698
+- Location: Chennai, India
