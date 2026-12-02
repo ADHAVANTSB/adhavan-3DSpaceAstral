@@ -49,6 +49,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Strongly typed backend development with .NET.",
     color: "#68217a",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/csharp.svg"),
     keyboardColor: "#8a2be2",
   },
   [SkillNames.TS]: {
@@ -78,6 +79,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "APIs, automation and AI-powered solutions.",
     color: "#3776ab",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/python.svg"),
     keyboardColor: "#ffd43b",
   },
   [SkillNames.ANGULAR]: {
@@ -87,6 +89,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Component-driven enterprise frontend development.",
     color: "#dd0031",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/angular.svg"),
     keyboardColor: "#dd0031",
   },
   [SkillNames.RXJS]: {
@@ -96,6 +99,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Reactive programming for Angular applications.",
     color: "#b7178c",
     icon: "https://cdn.simpleicons.org/reactivex/B7178C",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/rxjs.svg"),
     keyboardColor: "#b7178c",
   },
   [SkillNames.ANGULAR_MATERIAL]: {
@@ -105,6 +109,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Accessible, consistent Angular UI components.",
     color: "#dd0031",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/angularmaterial.svg"),
     keyboardColor: "#c3002f",
   },
   [SkillNames.HTML]: {
@@ -114,6 +119,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Semantic, accessible page structure.",
     color: "#e34f26",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/html5.svg"),
     keyboardColor: "#e34f26",
   },
   [SkillNames.CSS]: {
@@ -123,6 +129,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Responsive layouts and polished interfaces.",
     color: "#1572b6",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/css.svg"),
     keyboardColor: "#1572b6",
   },
   [SkillNames.BOOTSTRAP]: {
@@ -132,6 +139,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Responsive layouts with a proven UI toolkit.",
     color: "#7952b3",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/bootstrap.svg"),
     keyboardColor: "#7952b3",
   },
   [SkillNames.ASPNET]: {
@@ -141,6 +149,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Secure, scalable web APIs and services.",
     color: "#512bd4",
     icon: "https://cdn.simpleicons.org/dotnet/512BD4",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/aspnetcore.svg"),
     keyboardColor: "#512bd4",
   },
   [SkillNames.DOTNET]: {
@@ -150,6 +159,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Enterprise application development on .NET 8.",
     color: "#512bd4",
     icon: "https://cdn.simpleicons.org/dotnet/512BD4",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/dotnet.svg"),
     keyboardColor: "#6c3fd1",
   },
   [SkillNames.WEBAPI]: {
@@ -159,6 +169,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "RESTful services for web and mobile clients.",
     color: "#512bd4",
     icon: "https://cdn.simpleicons.org/swagger/85EA2D",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/webapi.svg"),
     keyboardColor: "#85ea2d",
   },
   [SkillNames.EF]: {
@@ -168,6 +179,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Typed data access and database migrations.",
     color: "#512bd4",
     icon: "https://cdn.simpleicons.org/dotnet/512BD4",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/efcore.svg"),
     keyboardColor: "#512bd4",
   },
   [SkillNames.MICROSERVICES]: {
@@ -177,6 +189,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Modular services designed to scale independently.",
     color: "#326ce5",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/microservices.svg"),
     keyboardColor: "#326ce5",
   },
   [SkillNames.REST]: {
@@ -186,6 +199,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Clean, well-documented API integrations.",
     color: "#ff6c37",
     icon: "https://cdn.simpleicons.org/postman/FF6C37",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/rest.svg"),
     keyboardColor: "#ff6c37",
   },
   [SkillNames.AZURE]: {
@@ -195,6 +209,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Cloud services, integrations and deployments.",
     color: "#0078d4",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/azure.svg"),
     keyboardColor: "#0078d4",
   },
   [SkillNames.AZURE_FUNCTIONS]: {
@@ -204,6 +219,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Event-driven serverless compute on Azure.",
     color: "#0062ad",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/azurefunctions.svg"),
     keyboardColor: "#0062ad",
   },
   [SkillNames.AZURE_SQL]: {
@@ -213,6 +229,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Managed relational data in the cloud.",
     color: "#0078d4",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/azuresql.svg"),
     keyboardColor: "#0078d4",
   },
   [SkillNames.SQLSERVER]: {
@@ -222,6 +239,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Relational data modeling and query tuning.",
     color: "#cc2927",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/sqlserver.svg"),
     keyboardColor: "#cc2927",
   },
   [SkillNames.MYSQL]: {
@@ -231,6 +249,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Relational databases for web applications.",
     color: "#4479a1",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/mysql.svg"),
     keyboardColor: "#4479a1",
   },
   [SkillNames.FASTAPI]: {
@@ -240,6 +259,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "High-performance Python APIs.",
     color: "#009688",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/fastapi.svg"),
     keyboardColor: "#009688",
   },
   [SkillNames.POWERBI]: {
@@ -249,6 +269,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Business intelligence dashboards and reporting.",
     color: "#f2c811",
     icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23F2C811'/%3E%3Ctext x='12' y='16' font-family='Arial' font-size='9' font-weight='bold' text-anchor='middle' fill='%23000'%3EBI%3C/text%3E%3C/svg%3E",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/powerbi.svg"),
     keyboardColor: "#f2c811",
   },
   [SkillNames.GIT]: {
