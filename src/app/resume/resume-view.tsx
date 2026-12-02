@@ -6,9 +6,10 @@ import { motion } from "motion/react";
 import { Download, ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import ResumeDoodle from "./resume-doodle";
+import { withBasePath } from "@/lib/base-path";
 
 // Drop the compiled PDF here: frontend/public/Adhavan_TSB_Resume.pdf
-const RESUME_PATH = "/Adhavan_TSB_Resume.pdf";
+const RESUME_PATH = withBasePath("/Adhavan_TSB_Resume.pdf");
 
 export default function ResumeView() {
   return (

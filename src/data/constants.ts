@@ -1,3 +1,5 @@
+import { withBasePath } from "@/lib/base-path";
+
 // order = keycap layout, 6 per row
 export enum SkillNames {
   CSHARP = "csharp",
@@ -56,7 +58,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Typed JavaScript for scalable web applications.",
     color: "#3178c6",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
-    keyboardIcon: "/assets/keyboard/logos/ts.svg",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/ts.svg"),
     keyboardColor: "#008fd5",
   },
   [SkillNames.JS]: {
@@ -66,7 +68,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "The language of the modern web.",
     color: "#f7df1e",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
-    keyboardIcon: "/assets/keyboard/logos/js.svg",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/js.svg"),
     keyboardColor: "#ff9408",
   },
   [SkillNames.PYTHON]: {
@@ -256,7 +258,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     shortDescription: "Version control and collaborative development.",
     color: "#f1502f",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
-    keyboardIcon: "/assets/keyboard/logos/git.svg",
+    keyboardIcon: withBasePath("/assets/keyboard/logos/git.svg"),
     keyboardColor: "#ff4622",
   },
 };

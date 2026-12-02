@@ -1,6 +1,7 @@
 // kenney audio packs (cc0), mp3 for safari; game over keeps a synth melody on top
+import { withBasePath } from "@/lib/base-path";
 
-const BASE = "/assets/game/sfx/";
+const BASE = withBasePath("/assets/game/sfx/");
 const CLIPS = [
   "crunch",
   "punch",

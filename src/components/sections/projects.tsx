@@ -10,6 +10,7 @@ import { ScrollArea } from "../ui/scroll-area";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { motion } from "motion/react";
+import { withBasePath } from "@/lib/base-path";
 
 import projects, { Project } from "@/data/projects";
 import { SectionHeader } from "./section-header";
@@ -50,7 +51,7 @@ const ProjectCard = ({ project }: { project: Project }) => {
             <ScrollingPreview
               src={project.src}
               alt={project.title}
-              bg={`/assets/backgrounds/${project.id}.jpg`}
+              bg={withBasePath(`/assets/backgrounds/${project.id}.jpg`)}
               isHovered={isHovered}
             />
             <div className="absolute w-full h-24 bottom-0 left-0 bg-gradient-to-t from-background via-background/80 to-transparent pointer-events-none z-10">

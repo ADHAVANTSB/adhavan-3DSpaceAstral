@@ -4,7 +4,7 @@
 
 **A developer portfolio you can actually play with.** Press keys on a 3D keyboard, explore the space theme, and browse projects and experience.
 
-### [✨ Live Demo → adhavantsb.github.io](https://adhavantsb.github.io)
+### [✨ Live Demo → adhavantsb.github.io/adhavan-3DSpaceAstral](https://adhavantsb.github.io/adhavan-3DSpaceAstral/)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Next.js 16](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org)
@@ -124,7 +124,7 @@ const config = {
   keywords: ["your", "keywords"],
   author: "Adhavan T S B",
   email: "adhavan955@gmail.com",
-  site: "https://adhavantsb.github.io",
+  site: "https://adhavantsb.github.io/adhavan-3DSpaceAstral",
 
   // GitHub stars button in the header
   githubUsername: "ADHAVANTSB",

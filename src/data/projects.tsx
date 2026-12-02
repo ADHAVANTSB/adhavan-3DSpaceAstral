@@ -4,7 +4,8 @@ import { TypographyH3, TypographyP } from "@/components/ui/typography";
 import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { ReactNode } from "react";
-const BASE_PATH = "/assets/projects-screenshots";
+import { withBasePath } from "@/lib/base-path";
+const BASE_PATH = withBasePath("/assets/projects-screenshots");
 
 // Renders a brand SVG from /public as a monochrome glyph that inherits the
 // surrounding text color (the skill dock styles every icon via currentColor),
@@ -74,7 +75,7 @@ const brand = (title: string, file: string): Skill => ({
   title,
   bg: "black",
   fg: "white",
-  icon: <MaskIcon src={`/assets/logos/${file}`} title={title} />,
+  icon: <MaskIcon src={withBasePath(`/assets/logos/${file}`)} title={title} />,
 });
 const textSkill = (title: string, mark: string): Skill => ({
   title,
@@ -124,7 +125,7 @@ const projects: Project[] = [
     id: "storekit",
     category: "Healthcare appointment booking",
     title: "Dial Care",
-    src: "/assets/projects-screenshots/storekit/landing.png",
+    src: `${BASE_PATH}/storekit/landing.png`,
     screenshots: ["landing.png"],
     skills: {
       frontend: [
@@ -197,7 +198,7 @@ const projects: Project[] = [
     id: "unottr",
     category: "Tamil & English voice assistant",
     title: "Aval AI Assistant",
-    src: "/assets/projects-screenshots/unottr/landing.webp",
+    src: `${BASE_PATH}/unottr/landing.webp`,
     screenshots: ["landing.webp"],
     skills: {
       frontend: [
@@ -246,7 +247,7 @@ const projects: Project[] = [
     id: "codingducks",
     category: "Document automation API",
     title: "Document Extraction API",
-    src: "/assets/projects-screenshots/codingducks/landing.png",
+    src: `${BASE_PATH}/codingducks/landing.png`,
     screenshots: ["landing.png"],
     skills: {
       frontend: [],
@@ -299,7 +300,7 @@ const projects: Project[] = [
     id: "gumbalup",
     category: "Interactive digital platform",
     title: "Nakshatra",
-    src: "/assets/projects-screenshots/gumbalup/landing.png",
+    src: `${BASE_PATH}/gumbalup/landing.png`,
     screenshots: ["landing.png"],
     skills: {
       frontend: [
@@ -345,7 +346,7 @@ const projects: Project[] = [
     id: "peakposts",
     category: "E-commerce & AI chatbot",
     title: "AI Chocolate Shop",
-    src: "/assets/projects-screenshots/peakposts/landing.png",
+    src: `${BASE_PATH}/peakposts/landing.png`,
     screenshots: ["landing.png"],
     skills: {
       frontend: [],
@@ -391,7 +392,7 @@ const projects: Project[] = [
     id: "kanbi",
     category: "Data engineering",
     title: "ADF to Fabric Migration",
-    src: "/assets/projects-screenshots/kanbi/landing.png",
+    src: `${BASE_PATH}/kanbi/landing.png`,
     screenshots: ["landing.png"],
     skills: {
       frontend: [],
@@ -438,7 +439,7 @@ const projects: Project[] = [
     id: "portfolio",
     category: "Business intelligence",
     title: "Power BI Dashboard",
-    src: "/assets/projects-screenshots/portfolio/landing.png",
+    src: `${BASE_PATH}/portfolio/landing.png`,
     screenshots: ["1.png"],
     skills: {
       frontend: [],

@@ -26,7 +26,7 @@ const config = {
   // hero line; reused as Person.description + llms.txt summary
   tagline: "Software Engineer | .NET Full Stack Developer",
   email: "adhavan955@gmail.com",
-  site: "https://adhavantsb.github.io",
+  site: "https://adhavantsb.github.io/adhavan-3DSpaceAstral",
 
   // for github stars button
   githubUsername: "ADHAVANTSB",
